@@ -9,8 +9,8 @@ With this repository serving as a collection of my Java projects, each project w
 folder and README, so that this specific README doesn't feel cluttered.
 
 ## Quicklinks
-Here are quicklinks to all of my projects README files for convenience.
-Note: The projects are ordered from when they are first created.
+Here are quick-links to all of the class specific README files for convenience.
+Note: In each class folder, projects are ordered from oldest created to latest.
 
 
 
