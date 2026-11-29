@@ -3,9 +3,10 @@ A collection of my school coding projects that use Java.
 
 ## Description
 This repository serves as a sort of storage/location for all of my past and current Java projects.
-There are projects, that I feel are relevant to show, here that are made for coding classes.
 
-With this repository serving as a collection of my Java projects, each project will have their own separate 
+These are projects that I feel are relevant to show, which were originally made for coding classes.
+
+With this repository serving as a collection of my class projects, each class folder will have their own separate 
 folder and README, so that this specific README doesn't feel cluttered.
 
 ## Quicklinks
